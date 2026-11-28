@@ -64,7 +64,7 @@ th:first-child, td:first-child {
 th:last-child, td:last-child {
   text-align: right;
   font-weight: normal;
-  color: lightgrey;
+  color: rgb(151, 141, 141);
 }
 
 /* List formatting */
@@ -72,3 +72,15 @@ th:last-child, td:last-child {
 ul {
     padding-inline-start: 1em;
 }
+
+.cred-btn {
+  display: table;
+  margin: 4px 0 12px;
+  padding: 2px 10px;
+  border: 1px solid #0A66C2;
+  border-radius: 12px;
+  color: #0A66C2;
+  font-size: 0.85em;
+  text-decoration: none;
+}
+.cred-btn:hover { background: #0A66C2; color: #fff; }
