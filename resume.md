@@ -6,13 +6,12 @@
 
 ## PROFESSIONAL SUMMARY
 
-Backend software engineer with almost two years of professional experience at Morgan Stanley, building on two years of intensive full stack training. Contributed to large-scale projects, including the migration of financial products to a strategic risk framework and the transition of services to private cloud infrastructure, ensuring data integrity through dual publishing. Also acted as release owner, coordinating development, QA and operations.
+Backend software engineer with a strong DevOps background and almost 3 years of experience. I worked in Linux every day, running and monitoring production jobs and automating tasks with Bash. As release owner, I coordinated development, QA and operations, ran release schedules and deployments with rollback plans, and maintained Jenkins CI/CD pipelines. I helped move services from self-hosted infrastructure to private cloud, using dual publishing to make sure no data was lost. AWS Certified Cloud Practitioner (CLF-C02), with hands-on Python, Java, SQL, Git and Docker. My background as a pharmacist shift lead taught me precision, process discipline and calm under pressure.
 
-Proficient in Python, Java, SQL and messaging infrastructure, with a strong foundation in object-oriented programming and Agile methodologies. Before moving into tech, worked as a pharmacist leading shifts which built strong attention to detail, communication and responsibility in high-stakes environments.
+**Tech Stack**:
+- **Cloud & DevOps**: AWS (Certified Cloud Practitioner), Linux, Bash, Jenkins (CI/CD), Docker, Git/GitHub, release management, cloud migration
+- **Programming**: Python, Java, Scala, SQL, PostgreSQL
 
-Following a career break for family and relocation, recently earned the AWS Certified Cloud Practitioner certification (CLF-C02) and keep sharpening skills through coursework and regular LeetCode practice. Actively seeking backend-focused opportunities to apply my technical expertise and continue growing in a collaborative team.
-
-**Tech stack**: Java, Scala, Python, SQL, Git, CI/CD (Jenkins)
 
 **Languages:** Hungarian (native), English (fluent), German (conversational), Spanish (learning)
 
@@ -30,7 +29,6 @@ _Career break for parenting and an international relocation, while staying profe
 - Completed HTML and CSS coursework (Meta, Coursera)
 - Solving algorithmic problems on LeetCode regularly to sharpen data structures and problem-solving skills
 - Refreshing computer science fundamentals and backend development
-
 
 
 | **Capgemini - Morgan Stanley**          | _Budapest, HUNGARY_ |
