@@ -6,7 +6,7 @@
 
 ## PROFESSIONAL SUMMARY
 
-Backend software engineer with a strong DevOps background and almost 3 years of experience. I worked in Linux every day, running and monitoring production jobs and automating tasks with Bash. As release owner, I coordinated development, QA and operations, ran release schedules and deployments with rollback plans, and maintained Jenkins CI/CD pipelines. I helped move services from self-hosted infrastructure to private cloud, using dual publishing to make sure no data was lost. AWS Certified Cloud Practitioner (CLF-C02), with hands-on Python, Java, SQL, Git and Docker. My background as a pharmacist shift lead taught me precision, process discipline and calm under pressure.
+Backend software engineer with a strong DevOps background and almost 2 years of experience. I worked in Linux every day, running and monitoring production jobs and automating tasks with Bash. As release owner, I coordinated development, QA and operations, ran release schedules and deployments with rollback plans, and maintained Jenkins CI/CD pipelines. I helped move services from self-hosted infrastructure to private cloud, using dual publishing to make sure no data was lost. AWS Certified Cloud Practitioner (CLF-C02), with hands-on Python, Java, SQL, Git and Docker. My background as a pharmacist shift lead taught me precision, process discipline and calm under pressure.
 
 **Tech Stack**:
 - **Cloud & DevOps**: AWS (Certified Cloud Practitioner), Linux, Bash, Jenkins (CI/CD), Docker, Git/GitHub, release management, cloud migration
